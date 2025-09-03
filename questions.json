@@ -1,0 +1,171 @@
+{
+  "heading": "Lines of Symmetry",
+  "topics": [
+    {
+        "heading": "Lines of Symmetry",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "How many lines of symmetry does an equilateral triangle have?<br><img width='30%' src='./assests/images/1.png'>",
+    "options": [
+      {"text": "2"},
+      {"text": "3"},
+      {"text": "4"},
+      {"text": "5"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "A square can be folded into equal halves in how many ways?<br><img width='30%' src='./assests/images/2.png'>",
+    "options": [
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "3"},
+      {"text": "4"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": "How many lines of symmetry does a rectangle have?<br><img width='30%' src='./assests/images/3.png'>",
+    "options": [
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "3"},
+      {"text": "4"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "How many lines of symmetry does this diagram have?<br><img width='30%' src='./assests/images/4.png'>",
+    "options": [
+      {"text": "4"},
+      {"text": "0"},
+      {"text": "2"},
+      {"text": "6"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Which shape has 6 lines of symmetry?<br><img width='30%' src='./assests/images/5.png'>",
+    "options": [
+      {"text": "Square"},
+      {"text": "Circle"},
+      {"text": "Regular hexagon"},
+      {"text": "Triangle"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": " A circle has 1 line of symmetry.",
+    "options": [
+      {"text": "True"},
+      {"text": "False"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": " The letter C has horizontal symmetry.",
+    "options": [
+      {"text": "True"},
+      {"text": "False"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": " The letter B has 1 vertical line of symmetry.",
+    "options": [
+      {"text": "True"},
+      {"text": "False"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "How many lines of symmetry does this diagram have?<br><img width='30%' src='./assests/images/6.png'>",
+    "options": [
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "3"},
+      {"text": "0"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": "How many lines of symmetry does this diagram have?<br><img width='30%' src='./assests/images/7.png'>",
+    "options": [
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "3"},
+      {"text": "4"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "How many lines of symmetry does this diagram have?<br><img width='30%' src='./assests/images/8.png'>",
+    "options": [
+      {"text": "Vertical"},
+      {"text": "Horizontal"},
+      {"text": "Both"},
+      {"text": "None"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "The number “3” has how many symmetry lines?",
+    "options": [
+      {"text": "0"},
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "Infinite"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "How many lines of symmetry does this diagram have?<br><img width='30%' src='./assests/images/9.png'>",
+    "options": [
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "3"},
+      {"text": "0"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": "Which letter has vertical symmetry?",
+    "options": [
+      {"text": "A"},
+      {"text": "F"},
+      {"text": "G"},
+      {"text": "R"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "How many symmetry lines does the letter “Y” have?",
+    "options": [
+      {"text": "0"},
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "3"}
+    ],
+    "answer": 1
+  }
+]
+
+
+      }
+  ]
+}
